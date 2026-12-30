@@ -1,16 +1,29 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "NMT: Neurodiagnostic Montage Template Scalp EEG",
-  "description": "A collection of 2,417 clinical scalp EEG recordings labeled as normal or abnormal, acquired with the standard 10-20 montage (19 EEG channels plus 2 reference electrodes). Recordings are stored in EDF format with variable sampling rates and durations. The dataset supports EEG-based pathology detection and normal/abnormal classification.",
-  "license": "CC BY-SA 4.0",
+  "title": "NMT: NUST-MH-TUKL Scalp EEG",
+  "description": "The NMT Scalp EEG Dataset contains 2,417 clinical EEG recordings from healthy and pathological subjects, annotated as normal or abnormal. Recordings use the standard 10-20 montage with 19 EEG channels plus 2 reference electrodes and are stored in EDF format. The dataset supports EEG-based pathology detection and normal/abnormal classification for predictive modeling.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Hussain A. Khan": {}
+    "Hussain A. Khan": {},
+    "Hassan Aqeel Khan": {},
+    "Rahat Ul Ain": {},
+    "Awais Mehmood Kamboh": {},
+    "Hammad Tanveer Butt": {},
+    "Saima Shafait": {},
+    "Wasim Alamgir": {},
+    "Didier Stricker": {},
+    "Faisal Shafait": {}
   },
   "keywords": [
     {
       "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "clinical EEG"
@@ -22,12 +35,7 @@
       "term": "normal/abnormal classification"
     },
     {
-      "term": "10-20 montage"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "scalp EEG"
     }
   ],
   "related_identifiers": [
@@ -55,6 +63,11 @@
       "identifier": "https://nemar.org/dataset/nm000181",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fnins.2021.755817",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,5 +86,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "25276e2083790136bdc13b37c87f9e54594abb548c7a35b703d4c05d912dfef8"
+  "methods_description": "Clinical scalp EEG recordings were acquired in the standard 10-20 montage with 19 EEG channels and 2 reference electrodes. Recordings were saved in EDF format and vary in sampling rate and duration.",
+  "source_hash": "a43b43850c6b9a99d4cffe9a0b91aaa00fcb6a89d84da131960f18dfc99f45b0"
 }
